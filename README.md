@@ -54,15 +54,6 @@ Meus interesses e atuações no meio acadêmico incluem:
 
 ---
 
-## 📊 Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kaiojnsc&show_icons=true&theme=algolia&hide_border=true&bg_color=0D1117" alt="Kaio's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaiojnsc&layout=compact&theme=algolia&hide_border=true&bg_color=0D1117" alt="Top Langs" width="48%" />
-</p>
-
----
-
 ## 📫 Vamos nos conectar!
 
 <p align="center">
