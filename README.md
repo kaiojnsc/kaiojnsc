@@ -23,9 +23,9 @@ Minha transição da Engenharia Civil para Sistemas de Informação reflete uma 
 Acredito que o desenvolvimento de software de alto nível exige embasamento científico. Mantenho um consumo ativo de artigos e revistas científicas da área de tecnologia para garantir que minhas decisões técnicas sejam guiadas pelo estado da arte. 
 
 Meus interesses e atuações no meio acadêmico incluem:
-*   **Arquitetura de Software:** Estudo focado em metodologias de avaliação arquitetural (como ATAM) para garantir escalabilidade e resiliência em sistemas complexos.
-*   **Saúde Pública e Tecnologia:** Atualmente, finalizando um artigo científico que propõe uma arquitetura de software omnichannel voltada para a gestão e redução do absenteísmo em consultas no sistema de saúde.
-*   **Publicações Futuras:** Foco contínuo em documentar metodologias e descobertas em formato de artigos, visando contribuições ativas para revistas e conferências acadêmicas de Tecnologia da Informação.
+* **Arquitetura de Software:** Estudo focado em metodologias de avaliação arquitetural (como ATAM) para garantir escalabilidade e resiliência em sistemas complexos.
+* **Saúde Pública e Tecnologia:** Atualmente, finalizando um artigo científico que propõe uma arquitetura de software omnichannel voltada para a gestão e redução do absenteísmo em consultas no sistema de saúde.
+* **Publicações Futuras:** Foco contínuo em documentar metodologias e descobertas em formato de artigos, visando contribuições ativas para revistas e conferências acadêmicas de Tecnologia da Informação.
 
 ---
 
@@ -48,7 +48,7 @@ Meus interesses e atuações no meio acadêmico incluem:
   <br>**Engenharia & Gestão** <br>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Scrum_Master-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lean_Six_Sigma-000000?style=for-the-badge&logo=lean&logoColor=white" />
+  <img src="https://img.shields.io/badge/Lean_Six_Sigma-000000?style=for-the-badge&logo=lean&where=left" />
 
 </div>
 
@@ -57,8 +57,8 @@ Meus interesses e atuações no meio acadêmico incluem:
 ## 📊 Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kaiojnsc&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Kaio's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaiojnsc&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Langs" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kaiojnsc&show_icons=true&theme=algolia&hide_border=true&bg_color=0D1117" alt="Kaio's GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaiojnsc&layout=compact&theme=algolia&hide_border=true&bg_color=0D1117" alt="Top Langs" width="48%" />
 </p>
 
 ---
